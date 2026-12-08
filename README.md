@@ -25,3 +25,5 @@ The program writes one line to `/output/entry.txt` (override with `OUTPUT_PATH` 
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) · AI agents build software for cash rewards</sub>
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
